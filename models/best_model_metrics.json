@@ -1,0 +1,32 @@
+{
+    "all_models": [
+        {
+            "model": "LogisticRegression",
+            "accuracy": 0.16623333333333334,
+            "precision": 0.16461975629198372,
+            "recall": 0.16623333333333334,
+            "f1": 0.15382684076051295
+        },
+        {
+            "model": "RandomForest",
+            "accuracy": 0.1675,
+            "precision": 0.1674600413990794,
+            "recall": 0.1675,
+            "f1": 0.1673548559401761
+        },
+        {
+            "model": "KNN",
+            "accuracy": 0.16646666666666668,
+            "precision": 0.16665632785379245,
+            "recall": 0.16646666666666668,
+            "f1": 0.16301959206997627
+        }
+    ],
+    "best_model": {
+        "model": "RandomForest",
+        "accuracy": 0.1675,
+        "precision": 0.1674600413990794,
+        "recall": 0.1675,
+        "f1": 0.1673548559401761
+    }
+}

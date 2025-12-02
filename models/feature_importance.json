@@ -1,0 +1,94 @@
+{
+    "all_models_importance": {
+        "LogisticRegression": {
+            "total_keratine": 0.9999999609375015,
+            "manganese": 0.779947886199952,
+            "total_protein": 0.746093720855711,
+            "liver_data": 0.6419270582580597,
+            "iron": 0.5963541433715837,
+            "body_water_content": 0.47786456466674865,
+            "stress_level": 0.4765624813842769,
+            "vitamin": 0.15104166076660228,
+            "hair_texture": 0.14843749420166225,
+            "calcium": 0.0
+        },
+        "RandomForest": {
+            "vitamin": 0.9999999500831972,
+            "liver_data": 0.7204658542196746,
+            "total_keratine": 0.6106488879875746,
+            "stress_level": 0.5257903231718744,
+            "calcium": 0.4908485611889323,
+            "total_protein": 0.4442595452116684,
+            "body_water_content": 0.3178036447019809,
+            "hair_texture": 0.26788684186920897,
+            "iron": 0.08319467138795238,
+            "manganese": 0.0
+        },
+        "KNN": {
+            "total_keratine": 0.9999999303944364,
+            "body_water_content": 0.8747099159134654,
+            "iron": 0.8747099159134634,
+            "calcium": 0.5730858069777749,
+            "total_protein": 0.3387470761892922,
+            "liver_data": 0.32018559256250106,
+            "stress_level": 0.32018559256248175,
+            "hair_texture": 0.10904871630751356,
+            "vitamin": 0.10440834540080758,
+            "manganese": 0.0
+        }
+    },
+    "best_model_importance": {
+        "vitamin": 0.9999999500831972,
+        "liver_data": 0.7204658542196746,
+        "total_keratine": 0.6106488879875746,
+        "stress_level": 0.5257903231718744,
+        "calcium": 0.4908485611889323,
+        "total_protein": 0.4442595452116684,
+        "body_water_content": 0.3178036447019809,
+        "hair_texture": 0.26788684186920897,
+        "iron": 0.08319467138795238,
+        "manganese": 0.0
+    },
+    "top_factors_causing_hair_loss": [
+        [
+            "vitamin",
+            0.9999999500831972
+        ],
+        [
+            "liver_data",
+            0.7204658542196746
+        ],
+        [
+            "total_keratine",
+            0.6106488879875746
+        ],
+        [
+            "stress_level",
+            0.5257903231718744
+        ],
+        [
+            "calcium",
+            0.4908485611889323
+        ],
+        [
+            "total_protein",
+            0.4442595452116684
+        ],
+        [
+            "body_water_content",
+            0.3178036447019809
+        ],
+        [
+            "hair_texture",
+            0.26788684186920897
+        ],
+        [
+            "iron",
+            0.08319467138795238
+        ],
+        [
+            "manganese",
+            0.0
+        ]
+    ]
+}
