@@ -1,5 +1,46 @@
+<div align="center">
 
-# Projeto - Predição de Queda de Cabelo (Hair Loss Prediction)
+# 💊 Hair Loss Prediction Pipeline
+
+**Pipeline de machine learning para prever a severidade da queda de cabelo e apontar os fatores que mais pesam nela**
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+<img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+<img src="https://img.shields.io/badge/Joblib-555555?style=for-the-badge" alt="Joblib" />
+
+</div>
+
+---
+
+## ⚡ Visão rápida
+
+```mermaid
+flowchart LR
+    A[hair_loss.csv] --> B[Pré-processamento<br/>StandardScaler + OneHotEncoder]
+    B --> C1[Logistic Regression]
+    B --> C2[Random Forest]
+    B --> C3[KNN]
+    C1 & C2 & C3 --> D{Melhor F1 weighted}
+    D --> E[best_model.joblib]
+    D --> F[Importância das features]
+```
+
+- **Problema:** classificação multiclasse (6 níveis de queda de cabelo) a partir de 10 variáveis clínicas e fisiológicas.
+- **Modelos:** Regressão Logística, Random Forest e KNN, comparados por F1 ponderado.
+- **Explicabilidade:** ranking de importância das features para indicar os fatores mais determinantes.
+- **Deploy:** pipeline completo (pré-processamento + modelo) serializado com Joblib e pronto para `predict.py`.
+
+```bash
+pip install -r requirements.txt
+python src/train.py     # treina, compara e salva o melhor modelo
+python src/predict.py   # usa o modelo salvo
+```
+
+---
+
+## 📚 Documentação do projeto
 
 **Disciplina:** Análise Preditiva  
 **Avaliação:** N3  
